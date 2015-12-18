@@ -1,3 +1,6 @@
+### 서버 기록
+- [디비 reset](db-reset)
+
 ### 회의록(google doc)
 - [10월 16일 금요일](https://docs.google.com/document/d/1S9TYerhz8zqp0P9KXs-NRdURFvZgGOrrMtXbhd2pf-k/edit?usp=drive_web)
 - [10월 19일 월요일](https://docs.google.com/document/d/1aAjv_L345Dy_NTqzsH4_pGWdrEJa4e7mT8zQdDSZDQ4/edit)
